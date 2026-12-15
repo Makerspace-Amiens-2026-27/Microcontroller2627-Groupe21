@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Journal du Groupe
-parent: Journal de bord
+title: Journal de bord
+nav_order: 8
 has_children: true
 ---
 
-# Journal du Groupe
+# Journal de bord
 
 Cette section regroupe l'ensemble des comptes-rendus chronologiques de nos séances de travail réalisées en équipe dans le cadre du projet de conception de notre console portable autour du microcontrôleur **Seeed Studio XIAO ESP32-S3**.
 
