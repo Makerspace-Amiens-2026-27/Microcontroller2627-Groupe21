@@ -103,4 +103,4 @@ permalink: /
 ## Le projet en 3D
 
 <div class="media-box">
-  {% include model3d.html src="assets/models/Otto
+  {% include model3d.html src="assets/models/Otto}
