@@ -1,31 +1,38 @@
-title: Console Portable ESP32-S3
-description: Conception d'une console de jeu rétro portable autour d'un XIAO ESP32-S3 (PCB KiCad, code embarqué et boîtier 3D).
+# ==============================================================================
+#  CONFIGURATION DU SITE — CONSOLE PORTABLE ESP32-S3 (GROUPE 21)
+# ==============================================================================
 
-# Adresse de VOTRE repo GitHub (sans "/" à la fin)
+# --- Identité du projet -------------------------------------------------------
+title: Console Portable ESP32-S3
+description: >
+  Conception d'une console de jeu rétro portable autour d'un XIAO ESP32-S3
+  (PCB KiCad, code embarqué et boîtier 3D).
+
+# --- Dépôt GitHub -------------------------------------------------------------
 gh_edit_repository: "https://github.com/Makerspace-Amiens/Microcontroller2627-Groupe21"
 
-# Thème & Apparence
+# --- Thème & Apparence --------------------------------------------------------
 theme: just-the-docs
 color_scheme: dark
 
-# Paramètres optionnels de "Just the Docs"
+# --- Navigation & Recherche ---------------------------------------------------
 just_the_docs:
   navigation_depth: 5
   search_enabled: true
   search_indexing: true
 
-# Diagrammes Mermaid : blocs de code ```mermaid dans les pages
+# --- Diagrammes Mermaid -------------------------------------------------------
 mermaid:
   version: "11.17.2"
 
-# Lien "Modifier cette page sur GitHub" en bas de chaque page
+# --- Liens d'édition en bas de page -------------------------------------------
 gh_edit_link: true
 gh_edit_link_text: "Modifier cette page sur GitHub"
 gh_edit_branch: "main"
 gh_edit_source: docs
 gh_edit_view_mode: "edit"
 
-# Encadrés utilisables dans les pages :
+# --- Encadrés personnalisés (Callouts) ----------------------------------------
 callouts:
   a_modifier:
     title: À modifier
